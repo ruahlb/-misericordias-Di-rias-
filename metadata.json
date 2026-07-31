@@ -1,0 +1,6 @@
+{
+  "name": "Misericórdias Diárias",
+  "description": "Um aplicativo cristão com versículos diários, orações, devoções, a Bíblia King James, e testemunhos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
